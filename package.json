@@ -1,6 +1,7 @@
 {
 	"name": "isthishumandown",
 	"version": "0.0.1",
+	"license": "SEE LICENSE IN LICENSE",
 	"private": true,
 	"scripts": {
 		"dev": "vite dev",
